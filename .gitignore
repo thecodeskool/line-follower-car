@@ -1,0 +1,7 @@
+# Photos, old tests and backups stay on my computer
+*.jpg
+*.png
+.DS_Store
+camera/
+car_working/
+straight_check/
